@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Eventos.API/Eventos.API.csproj" />
+  <Project Path="Eventos.Modelos/Eventos.Modelos.csproj" />
+</Solution>
