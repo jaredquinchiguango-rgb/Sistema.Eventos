@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Elementos de la solución/">
+    <File Path="DeckerFile.MVC" />
     <File Path="DockerFile.API" />
   </Folder>
   <Project Path="API.Consumer/API.Consumer.csproj" Id="144a73eb-fe76-460c-98dd-372611c11fc1" />
