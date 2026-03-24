@@ -3,7 +3,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Eventos.API.Data;
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<EventosAPIContext>(options =>
-    options.UseNpgsql(builder.Configuration.GetConnectionString("API_Evento") ?? throw new InvalidOperationException("Connection string 'EventosAPIContext' not found.")));
+    options.UseNpgsql(builder.Configuration.GetConnectionString("Eventos_Render") ?? throw new InvalidOperationException("Connection string 'EventosAPIContext' not found.")));
 
 // Add services to the container.
 
@@ -22,6 +22,7 @@ if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI();
+    
 }
 
 app.UseHttpsRedirection();

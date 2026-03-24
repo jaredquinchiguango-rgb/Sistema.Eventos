@@ -55,6 +55,8 @@ namespace Eventos.API.Controllers
 
             _context.Entry(usuario).State = EntityState.Modified;
 
+            usuario.usu_password = BCrypt.Net.BCrypt.HashPassword(usuario.usu_password); 
+
             try
             {
                 await _context.SaveChangesAsync();
@@ -79,11 +81,14 @@ namespace Eventos.API.Controllers
         [HttpPost]
         public async Task<ActionResult<Usuario>> PostUsuario(Usuario usuario)
         {
+            usuario.usu_password = BCrypt.Net.BCrypt.HashPassword(usuario.usu_password);
+
             _context.Usuario.Add(usuario);
             await _context.SaveChangesAsync();
 
             return CreatedAtAction("GetUsuario", new { id = usuario.usu_id }, usuario);
         }
+
 
         // DELETE: api/Usuarios/5
         [HttpDelete("{id}")]

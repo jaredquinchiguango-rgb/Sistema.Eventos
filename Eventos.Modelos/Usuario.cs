@@ -13,6 +13,7 @@ namespace Eventos.Modelos
         public string usu_nombre { get; set; }
         public string usu_apellido { get; set; }
         public string usu_email { get; set; }
+
         public string usu_password { get; set; }
 
         [ForeignKey("RolId")]

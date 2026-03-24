@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="API.Consumer/API.Consumer.csproj" Id="144a73eb-fe76-460c-98dd-372611c11fc1" />
   <Project Path="Eventos.API/Eventos.API.csproj" />
   <Project Path="Eventos.Modelos/Eventos.Modelos.csproj" />
+  <Project Path="Eventos.MVC/Eventos.MVC.csproj" Id="e0f3561a-3db6-4200-8508-90064ce6ad7d" />
+  <Project Path="Eventos.Servicios/Eventos.Servicios.csproj" Id="120c8450-0b33-4a9f-a2fa-1e72c59d5e78" />
 </Solution>
