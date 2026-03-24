@@ -74,7 +74,8 @@ namespace Eventos.Servicios
                     usu_nombre = usu_nombre,
                     usu_apellido = usu_apellido,
                     usu_email = usu_email,
-                    usu_password = usu_password
+                    usu_password = usu_password,
+                    RolId = 2
                 };
 
                 Crud<Usuario>.Create(nuevoUsuario);

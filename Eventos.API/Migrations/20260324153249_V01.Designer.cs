@@ -12,7 +12,7 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace Eventos.API.Migrations
 {
     [DbContext(typeof(EventosAPIContext))]
-    [Migration("20260322220428_V01")]
+    [Migration("20260324153249_V01")]
     partial class V01
     {
         /// <inheritdoc />
