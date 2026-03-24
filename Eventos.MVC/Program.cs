@@ -4,7 +4,7 @@ using Eventos.Servicios.Interfaces;
 using Eventos.Servicios;
 
 
-Crud<Usuario>.EndPoint = "https://localhost:7053/api/Usuarios";
+Crud<Usuario>.EndPoint = "https://sistema-eventos-5jmn.onrender.com/api/Usuarios";
 
 var builder = WebApplication.CreateBuilder(args);
 
