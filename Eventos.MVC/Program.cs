@@ -11,6 +11,8 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+//Permite que los servicios (como AuthService) gestionen la pulsera digital de autenticación (cookies)
+// y sepan que usuarios esatan logueando en todo momento
 builder.Services.AddScoped<IAuthService, AuthService>();
 
 

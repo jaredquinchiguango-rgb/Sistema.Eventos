@@ -77,7 +77,8 @@ namespace Eventos.Servicios
                     usu_password = usu_password,
                     RolId = 2
                 };
-
+                // Envía el objeto 'nuevoUsuario' (con la clave aún en texto plano) 
+                // hacia la API mediante una petición HTTP POST.
                 Crud<Usuario>.Create(nuevoUsuario);
 
                 return true;
